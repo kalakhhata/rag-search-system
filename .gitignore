@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+pytest-cache-files-*/
+faiss_data/
+*.faiss
+*.bm25.json
+.DS_Store
+.venv/
+venv/
+*.egg-info/
